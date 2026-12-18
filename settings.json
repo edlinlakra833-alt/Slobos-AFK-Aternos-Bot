@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "COKASMP.aternos.me",
+    "port": 51768,
     "version": "",
     "try-creative": false
   },
